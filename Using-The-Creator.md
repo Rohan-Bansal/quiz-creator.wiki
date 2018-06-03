@@ -8,4 +8,4 @@
 4. Now click the question, and a separate window should pop up where you can edit the four answer choices (it does not have to be four; if you want less, leave the rest blank). 
 5. Click the *✔* next to the correct answer, and it should turn green. The program autosaves, so when you close the window the edits to the question will be saved as well. 
 6. Keep creating and modifying questions until the unofficial limit is reached, which is currently 24 questions.
-7. When finished, press the **Save&Play** button at the bottom to finish editing (you can come back later) and play the quiz in which another window will pop up, and you can quiz yourself or others in a timed (WIP) multiple choice test that will report the score at the end.
+7. When finished, press the **Save&Play** button at the bottom to finish editing (you can come back later) and play the quiz in which another window will pop up, and you can quiz yourself or others in a multiple choice test that will report the score at the end.
